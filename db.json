@@ -1,0 +1,16 @@
+{
+  "tasks": [
+    {
+      "id": "2",
+      "description": "Сдать курсы по БД",
+      "status": "active",
+      "deadline": "2026-02-27"
+    },
+    {
+      "id": "3",
+      "description": "Найти работу",
+      "status": "completed",
+      "deadline": "2026-02-27"
+    }
+  ]
+}
